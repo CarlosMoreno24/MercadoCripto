@@ -1,0 +1,15 @@
+{
+  "name": "mercado-cripto",
+  "private": true,
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "scripts": {
+    "install:backend": "npm install --prefix Backend",
+    "install:frontend": "npm install --prefix Frontend",
+    "install:all": "npm run install:backend && npm run install:frontend",
+    "start:backend": "npm --prefix Backend start",
+    "start:frontend": "npm --prefix Frontend start",
+    "start:all": "concurrently \"npm --prefix Backend start\" \"npm --prefix Frontend start\""
+  }
+}
